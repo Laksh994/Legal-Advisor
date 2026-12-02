@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Generated data
+backend/uploads/
+backend/vector_store_data/
+backend/*.db
+
+# IDE
+.vscode/
